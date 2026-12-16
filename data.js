@@ -1,5 +1,5 @@
 // 자동 생성된 데이터 파일
-// 마지막 업데이트: 2026. 12. 15. 오전 9:46:22
+// 마지막 업데이트: 2026. 12. 16. 오전 5:30:21
 window.dashboardData = {
   "totalPosts": 100,
   "currentDay": 100,
@@ -77,7 +77,7 @@ window.dashboardData = {
       "day": 100
     }
   ],
-  "lastUpdated": "2026-12-15T09:46:22.309Z",
+  "lastUpdated": "2026-12-16T05:30:21.296Z",
   "projectInfo": {
     "startDate": "2025-09-23",
     "endDate": "2025-12-31",
